@@ -1,0 +1,12 @@
+outputs/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+*.log
+.venv/
+.env
+.DS_Store
+.ruff_cache/
+.pytest_cache/
